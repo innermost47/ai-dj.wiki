@@ -158,4 +158,4 @@ strategy:
 
 ---
 *This is an ongoing investigation. If you have insights into the 
-local vs GitHub Actions differences, please contribute to the discussion!*
+local vs GitHub Actions differences, please start a discussion!*
