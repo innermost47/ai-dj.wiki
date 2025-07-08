@@ -5,14 +5,14 @@ OBSIDIAN-Neural offers three installation methods depending on your needs:
 ### 🎯 **Option 1: Beta Testing (Easiest)**
 - **No setup required** - just download and use!
 - Contact for free API key: `b03caa1n5@mozmail.com`
-- Download VST3 from [[Releases](https://github.com/innermost47/ai-dj/releases)](https://github.com/innermost47/ai-dj/releases)
+- Download VST3 from [Releases](https://github.com/innermost47/ai-dj/releases)
 - **Limited slots available** (10 total)
 
 ### 🔧 **Option 2: Build from Source (Recommended)**
 
 **Prerequisites:**
-1. **Python 3.10+** installed from [[python.org](https://python.org/)](https://python.org)
-2. Get [[Stability AI access](https://huggingface.co/stabilityai/stable-audio-open-1.0)](https://huggingface.co/stabilityai/stable-audio-open-1.0) on Hugging Face
+1. **Python 3.10+** installed from [python.org](https://python.org/)
+2. Get [Stability AI access](https://huggingface.co/stabilityai/stable-audio-open-1.0) on Hugging Face
 3. Wait for approval (usually minutes to hours)
 
 **Installation Steps:**
@@ -116,7 +116,7 @@ python installer.py
 - Copy-paste the URL for VST configuration
 
 ### 4. **Configure VST in DAW**
-- Download VST3 from [[Releases](https://github.com/innermost47/ai-dj/releases)](https://github.com/innermost47/ai-dj/releases) if not built
+- Download VST3 from [Releases](https://github.com/innermost47/ai-dj/releases) if not built
 - Load OBSIDIAN-Neural.vst3 in your DAW
 - Paste server URL from server interface
 - Add API key if using authentication
