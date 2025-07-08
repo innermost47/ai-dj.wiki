@@ -19,6 +19,12 @@ OBSIDIAN-Neural is a real-time AI music generation VST3 plugin designed for live
 - **MIDI triggering** - play samples from your keyboard (C3-B3)
 - **Perfect DAW sync** - everything locks to your project tempo
 - **Stems separation** - isolate drums, bass, vocals from generated audio
+- **Beat repeat** - loop sections with tempo-synced intervals (4 beats to 1/128)
+- **Time-stretch & pitch** - adjust samples without losing sync
+- **Individual outputs** - route each track to separate DAW channels
+- **Advanced sequencer** - bypass mode for direct composition workflow
+- **MIDI learn** - map any controller to any parameter for live performance
+- **Session management** - save/load complete setups with all samples
 
 ## System Requirements
 
